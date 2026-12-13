@@ -15,6 +15,14 @@ data:
       - roboshop-admin
       userarn: arn:aws:iam::316742357412:user/ramesh
       username: ramesh
+    - groups:
+      - roboshop-admin
+      userarn: arn:aws:iam::316742357412:user/john
+      username: john
+    - groups:
+      - roboshop-admin
+      userarn: arn:aws:iam::316742357412:user/rahim
+      username: rahim
 kind: ConfigMap
 metadata:
   creationTimestamp: "2026-12-13T17:51:54Z"
